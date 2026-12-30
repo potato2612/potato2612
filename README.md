@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm potato2612
 
-<!--
-**potato2612/potato2612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+大一新生，正在通过 Vibe Coding 快速构建可运行的网页应用。
 
-Here are some ideas to get you started:
+## 项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Minimalist Portfolio](https://minimalist-portfolio-sdsl.bolt.host) — 个人作品集单页
+- [Winter Study Tracker](https://winter-break-study-t-6k7h.bolt.host) — 寒假学习打卡工具
+
+## 工具链
+
+Bolt.new · GitHub · React · Tailwind CSS · localStorage
+
+## 联系
+
+- GitHub: https://github.com/potato2612
